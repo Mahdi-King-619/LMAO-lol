@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11130f">
+    <meta name="description" content="Five quick questions. One very unofficial country leaderboard. Play the World Quiz demo.">
+    <title>World Quiz — Five questions. One world.</title>
+    <link rel="preload" as="image" href="assets/city-night.jpg">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="World Quiz home">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span>WORLD<span class="brand-light">QUIZ</span></span>
+      </a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="#how-it-works">The idea</a>
+        <a href="#standings">Standings</a>
+      </nav>
+      <a class="header-cta" href="#play">Play the demo <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-image" aria-hidden="true"></div>
+        <div class="hero-grain" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow"><span class="live-dot"></span> A tiny test of global brainpower</p>
+          <h1 id="hero-title">One world.<br>Five questions.<br><em>Who knows most?</em></h1>
+          <p class="hero-copy">A little knowledge can take you anywhere. Take the quick quiz and put your country on the board.</p>
+          <div class="hero-actions">
+            <a class="button button-lime" href="#play">Take the 5-question quiz <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#how-it-works">How it works <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-footnote"><span class="footnote-line"></span> No sign-up. Just five questions.</div>
+        </div>
+        <div class="hero-aside" aria-label="Quiz preview">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="aside-card">
+            <div class="aside-card-top"><span>THE WORLD IS</span><span class="tiny-star">✳</span></div>
+            <strong>one big<br>classroom.</strong>
+            <span class="aside-caption">What do you know?</span>
+          </div>
+          <div class="aside-photo">
+            <img src="assets/classroom.png" alt="A classroom projector showing a lesson, with a playful quiz caption">
+            <span class="photo-tag">THE CLASSROOM ROUND</span>
+          </div>
+          <span class="scribble" aria-hidden="true">✳</span>
+        </div>
+        <a class="scroll-cue" href="#how-it-works" aria-label="Scroll to learn how it works"><span></span> SCROLL TO EXPLORE</a>
+        <div class="hero-index" aria-hidden="true">01 / 03</div>
+      </section>
+
+      <section class="ticker" aria-label="Quiz details">
+        <div class="ticker-track">
+          <span>GENERAL KNOWLEDGE</span><i>✳</i><span>NO TRICK QUESTIONS</span><i>✳</i><span>FIVE QUESTIONS</span><i>✳</i><span>ONE SHARED WORLD</span><i>✳</i>
+          <span>GENERAL KNOWLEDGE</span><i>✳</i><span>NO TRICK QUESTIONS</span><i>✳</i><span>FIVE QUESTIONS</span><i>✳</i><span>ONE SHARED WORLD</span><i>✳</i>
+        </div>
+      </section>
+
+      <section class="intro-section section-wrap" id="how-it-works">
+        <div class="section-kicker"><span>01</span> THE IDEA</div>
+        <div class="intro-grid">
+          <h2>Big questions.<br><span>Friendly</span> competition.</h2>
+          <div class="intro-copy">
+            <p>Five bite-sized questions from science, geography, history and more. Get one right, and your country gets a point.</p>
+            <p>This little demo is just for fun: no stranger matching or live global scores yet. Pick a country, play a round, and see how you do.</p>
+            <a class="underlined-link" href="#play">Okay, I'm in <span aria-hidden="true">↘</span></a>
+          </div>
+        </div>
+        <div class="steps">
+          <article class="step-card">
+            <span class="step-number">01 / PICK</span>
+            <div class="step-icon" aria-hidden="true">◎</div>
+            <h3>Choose your flag</h3>
+            <p>Pick a country to cheer for. Every correct answer adds to its demo score.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">02 / THINK</span>
+            <div class="step-icon icon-sun" aria-hidden="true">✳</div>
+            <h3>Give it your best</h3>
+            <p>Five questions, four choices each. No obscure pop-culture deep cuts.</p>
+          </article>
+          <article class="step-card">
+            <span class="step-number">03 / SEE</span>
+            <div class="step-icon icon-arrow" aria-hidden="true">↗</div>
+            <h3>Check your result</h3>
+            <p>See your score and a sample leaderboard. The standings are for demonstration only.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="play-section" id="play">
+        <div class="play-inner">
+          <div class="section-kicker"><span>02</span> YOUR TURN</div>
+          <div class="play-heading">
+            <div>
+              <p class="eyebrow dark-eyebrow"><span class="live-dot"></span> THE WORLD QUIZ / DEMO</p>
+              <h2>Ready when<br>you are.</h2>
+            </div>
+            <p class="play-intro">Choose the country you're playing for, then see how many you can get right. Your score stays right here in your browser.</p>
+          </div>
+          <div class="quiz-panel" id="quiz-panel">
+            <div class="quiz-sidebar">
+              <span class="quiz-label">YOUR COUNTRY</span>
+              <label class="select-wrap" for="country-select">
+                <span class="select-flag" id="selected-flag" aria-hidden="true">🇺🇸</span>
+                <select id="country-select" aria-label="Choose your country">
+                  <option value="United States" data-flag="🇺🇸">United States</option>
+                  <option value="United Kingdom" data-flag="🇬🇧">United Kingdom</option>
+                  <option value="Canada" data-flag="🇨🇦">Canada</option>
+                  <option value="India" data-flag="🇮🇳">India</option>
+                  <option value="Australia" data-flag="🇦🇺">Australia</option>
+                  <option value="Japan" data-flag="🇯🇵">Japan</option>
+                  <option value="Brazil" data-flag="🇧🇷">Brazil</option>
+                  <option value="France" data-flag="🇫🇷">France</option>
+                  <option value="Germany" data-flag="🇩🇪">Germany</option>
+                  <option value="Pakistan" data-flag="🇵🇰">Pakistan</option>
+                  <option value="Other" data-flag="🌍">Other</option>
+                </select>
+                <span class="select-chevron" aria-hidden="true">⌄</span>
+              </label>
+              <div class="sidebar-rule"></div>
+              <div class="round-info"><span>ROUND LENGTH</span><strong>05 <small>questions</small></strong></div>
+              <div class="round-info"><span>TIME TO PLAY</span><strong>~ 1 <small>minute</small></strong></div>
+              <div class="sidebar-note"><span>✳</span> Go with your gut.<br>You've got this.</div>
+            </div>
+            <div class="quiz-main">
+              <div class="quiz-status">
+                <span class="question-count" id="question-count">READY TO PLAY</span>
+                <div class="progress-dots" id="progress-dots" aria-label="Question progress">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="quiz-content" id="quiz-content" aria-live="polite">
+                <span class="question-category">A QUICK BRAIN WARM-UP</span>
+                <h3 class="question-title">Five questions between you and glory.</h3>
+                <p class="question-hint">No pressure. It's only the whole world (demo) watching.</p>
+                <button class="button button-dark" id="start-button" type="button">Let's play <span aria-hidden="true">→</span></button>
+              </div>
+            </div>
+          </div>
+          <p class="demo-disclaimer">Demo experience · Scores are stored only on this device · Not a live country ranking</p>
+        </div>
+      </section>
+
+      <section class="standings-section section-wrap" id="standings">
+        <div class="section-kicker"><span>03</span> THE SCOREBOARD</div>
+        <div class="standings-heading">
+          <div><p class="eyebrow dark-eyebrow">JUST FOR THE FUN OF IT</p><h2>A world of<br><span>possibilities.</span></h2></div>
+          <div class="standings-side"><span class="sample-badge"><span></span> SAMPLE STANDINGS</span><p>A playful preview — not live results. Your own best score appears here after your first round.</p></div>
+        </div>
+        <div class="standings-table">
+          <div class="table-head"><span>RANK</span><span>COUNTRY</span><span>DEMO SCORE</span><span>STATUS</span></div>
+          <div id="standings-rows">
+            <div class="table-row"><span class="rank">01</span><span class="country-name"><span>🇯🇵</span> Japan</span><span class="score-bar"><i style="--score: 82%"></i></span><span class="sample-label">SAMPLE</span></div>
+            <div class="table-row"><span class="rank">02</span><span class="country-name"><span>🇨🇦</span> Canada</span><span class="score-bar"><i style="--score: 68%"></i></span><span class="sample-label">SAMPLE</span></div>
+            <div class="table-row"><span class="rank">03</span><span class="country-name"><span>🇮🇳</span> India</span><span class="score-bar"><i style="--score: 54%"></i></span><span class="sample-label">SAMPLE</span></div>
+          </div>
+          <div class="table-foot"><span>YOUR RESULT IS SAVED LOCALLY AFTER YOU PLAY</span><a href="#play">Play a round <span aria-hidden="true">↗</span></a></div>
+        </div>
+      </section>
+
+      <section class="closing">
+        <div class="closing-image" aria-hidden="true"></div>
+        <div class="closing-content">
+          <span class="closing-star" aria-hidden="true">✳</span>
+          <p class="eyebrow">YOUR COUNTRY IS COUNTING ON YOU*</p>
+          <h2>Well, not really.<br><em>But go on.</em></h2>
+          <a class="button button-lime" href="#play">Give it a go <span aria-hidden="true">↗</span></a>
+          <small>* It's a demo. Have fun.</small>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">W</span><span>WORLD<span class="brand-light">QUIZ</span></span></a>
+      <p>Curiosity looks good on everyone.</p>
+      <span class="footer-meta">A LITTLE INTERNET SIDE QUEST · 2026</span>
+    </footer>
+  </body>
+</html>
